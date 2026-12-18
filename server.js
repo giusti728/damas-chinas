@@ -1,6 +1,6 @@
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),Game=require('./engine.js');
 const PORT=Number(process.env.PORT)||3000,rooms=new Map();
-const publicFiles={'/':'index.html','/index.html':'index.html','/engine.js':'engine.js','/client.js':'client.js'};
+const publicFiles={'/':'index.html','/index.html':'index.html','/engine.js':'engine.js','/client.js':'client.js','/turnos.js':'turnos.js'};
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8'};
 function json(res,data,status=200){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(data))}
 function fail(res,error,status=400){json(res,{error},status)}
