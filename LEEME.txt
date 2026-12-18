@@ -1,0 +1,42 @@
+DAMAS CHINAS V4 - COLOR Y RETO SIN AYUDAS
+=======================================
+
+NOVEDADES:
+- Elegir color antes de jugar. Los 6 colores quedan vinculados a los 6 triángulos.
+- En 2 jugadores se usa un par de triángulos opuestos según el color elegido.
+- En 4 jugadores se emplean dos pares opuestos. En 6 se ocupa toda la estrella.
+- En juego local puedes elegir el color de cada participante, sin repetirlo.
+- Al crear una sala online eliges tu color; cada amigo elige un color libre al unirse.
+- FACILITO y NORMAL: al seleccionar una ficha se muestran las casillas legales, incluidos saltos múltiples.
+- DIFÍCIL y EXTREMEEE: no se destacan las casillas legales, pero el motor sigue rechazando movimientos imposibles. La canica elegida sigue marcada.
+
+SE MANTIENE:
+- 1 persona contra 1, 3 o 5 IA.
+- Varias personas, con posibilidad de completar puestos con IA.
+- 4 estrategias de IA: Facilito, Normal, Difícil, Extremeee.
+- Huecos claros con borde de zona, canicas brillantes y cartel central de victoria con festejo.
+- Salas online de 1-6 personas, con partidas de 2/4/6 puestos.
+
+JUEGO SIN SERVIDOR:
+Abre el archivo damas_chinas_v4.html en Chrome, Edge o Firefox.
+Permite jugar a personas y contra IA desde el mismo dispositivo.
+
+JUEGO ONLINE:
+1. Descomprime damas_chinas_v4_online.zip en una carpeta.
+2. Instala Node.js 18 o superior, si todavía no lo tienes: https://nodejs.org/
+3. Abre una terminal dentro de la carpeta extraída.
+4. Ejecuta: node server.js
+5. Abre http://localhost:3000
+6. Elige 'Online', el total de puestos, cuántos humanos, el nivel y el color del creador.
+7. Pulsa 'Crear sala con mi color' y comparte el código o enlace.
+8. Cada invitado introduce/copia el código y escoge un color disponible antes de entrar.
+
+Si tus amigos están en la misma red, pueden conectarse mediante la IP local del PC servidor.
+Si están en redes distintas, hay que desplegar el servidor Node.js en alojamiento público
+compatible con SSE y HTTPS. Este fichero no publica automáticamente la web.
+Las salas se almacenan en RAM y se pierden si se reinicia el servidor.
+Salir de una sala no libera la plaza, pero la sesión puede restaurarse al volver
+al mismo navegador mientras el servidor mantenga la partida.
+
+No hay paquetes npm adicionales. Los archivos index.html, engine.js, client.js y
+server.js deben estar en la misma carpeta. El paquete incluye esas piezas.
